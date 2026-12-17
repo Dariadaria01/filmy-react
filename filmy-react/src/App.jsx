@@ -1,4 +1,4 @@
-import { useState, useEffect, use } from "react";
+import { useState, useEffect } from "react";
 import './App.css'
 
 
@@ -81,6 +81,7 @@ return (
         <div className='filter-group'>
           <label htmlFor='gatunek'>Wybierz gatunek:</label>
           <select
+          id="gatunek"
             value={wybranyGatunek}
             onChange={(e) => {
               setWybranyGatunek(e.target.value);
@@ -97,7 +98,7 @@ return (
         </div>
       </div>
     </div>
-    <ul>
+    <ul className="movie-list">
       {czyLaduje && <li>Ładowanie filmów...</li>}
       {!czyLaduje && blad && <li>Nie udało się pobrać filmów.</li>}
 
